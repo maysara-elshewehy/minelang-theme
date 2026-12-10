@@ -5,7 +5,10 @@
         "**/.hg": true,
         "**/.jj": true,
         "**/.DS_Store": true,
-        "**/Thumbs.db": true
+        "**/Thumbs.db": true,
+        ".hugo_build.lock": true
     },
-    "hide-files.files": []
+    "hide-files.files": [
+        ".hugo_build.lock"
+    ]
 }
