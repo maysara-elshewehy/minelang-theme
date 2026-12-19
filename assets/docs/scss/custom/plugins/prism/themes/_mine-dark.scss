@@ -1,0 +1,316 @@
+/* PrismJS Mine Dark Theme
+Originally by tabuckner
+Mine brand palette
+License: MIT
+Adapted for Mine Docs
+*/
+
+/*
+VS CODE DARK+ COLOR SCHEME
+- background: #171717
+- foreground: #eeeeee
+- selection: #24493a
+- comment: #747474 (green)
+- keyword: #bda4ff (blue)
+- string: #ce9178 (orange)
+- function: #8cc8ff (yellow)
+- class-name: #3ecf8e (teal)
+*/
+
+:root {
+    --prism-code-color: #eeeeee;
+    --prism-code-bg: #171717;
+    --prism-code-scrollbar-thumb-color: var(--gray-600);
+    --prism-line-highlight-bg-color: #24493a;
+    --prism-copy-btn-bg-hover-color: var(--gray-700);
+}
+
+[data-dark-mode] {
+    --prism-code-color: #eeeeee;
+    --prism-code-bg: #171717;
+    --prism-code-scrollbar-thumb-color: var(--gray-600);
+    --prism-line-highlight-bg-color: #24493a;
+    --prism-copy-btn-bg-hover-color: var(--gray-700);
+}
+
+code[class*="language-"],
+pre[class*="language-"] {
+    color: #eeeeee;
+    font-size: 13px;
+    text-shadow: none;
+    font-family: Menlo, Monaco, Consolas, "Andale Mono", "Ubuntu Mono", "Courier New", monospace;
+    direction: ltr;
+    text-align: left;
+    white-space: pre;
+    word-spacing: normal;
+    word-break: normal;
+    line-height: 1.5;
+    -moz-tab-size: 4;
+    -o-tab-size: 4;
+    tab-size: 4;
+    -webkit-hyphens: none;
+    -moz-hyphens: none;
+    -ms-hyphens: none;
+    hyphens: none;
+}
+
+pre > code[class*="language-"] {
+    font-size: 1em;
+}
+
+pre[class*="language-"],
+:not(pre) > code[class*="language-"] {
+    background: var(--prism-code-bg);
+}
+
+pre[class*="language-"] {
+    // padding: 1em;
+    // margin: .5em 0;
+    overflow: auto;
+    border-radius: 0 0 4px 4px;
+}
+
+:not(pre) > code[class*="language-"] {
+    padding: .1em .3em;
+    border-radius: .3em;
+    color: #6ee7b0;
+    background: var(--prism-code-bg);
+}
+
+pre[class*="language-"]::selection, 
+pre[class*="language-"] ::selection,
+code[class*="language-"]::selection, 
+code[class*="language-"] ::selection {
+    text-shadow: none;
+    background: var(--prism-line-highlight-bg-color);
+}
+
+.line-highlight:before,
+.line-highlight[data-end]:after {
+    background-color: var(--prism-line-highlight-bg-color);
+}
+
+[data-copy-state="copy"] span:empty::before {
+    background-color: var(--gray-500);
+}
+
+[data-copy-state="copy"] span:empty:hover::before {
+    background-color: var(--prism-copy-btn-bg-hover-color);
+}
+
+[data-copy-state="copy-success"] span:empty::before {
+    background-color: var(--emerald-400);
+}
+
+.namespace {
+    opacity: .7;
+}
+
+.token.doctype .token.doctype-tag {
+    color: #bda4ff;
+}
+
+.token.doctype .token.name {
+    color: #ffffff;
+}
+
+.token.comment,
+.token.prolog {
+    color: #747474;
+}
+
+.token.punctuation,
+.language-html .language-css .token.punctuation,
+.language-html .language-javascript .token.punctuation {
+    color: #eeeeee;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.inserted,
+.token.unit {
+    color: #ffcda1;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.deleted {
+    color: #ce9178;
+}
+
+.language-css .token.string.url {
+    text-decoration: underline;
+}
+
+.token.operator,
+.token.entity {
+    color: #eeeeee;
+}
+
+.token.operator.arrow {
+    color: #bda4ff;
+}
+
+.token.atrule {
+    color: #ce9178;
+}
+
+.token.atrule .token.rule {
+    color: #c586c0;
+}
+
+.token.atrule .token.url {
+    color: #ffffff;
+}
+
+.token.atrule .token.url .token.function {
+    color: #8cc8ff;
+}
+
+.token.atrule .token.url .token.punctuation {
+    color: #eeeeee;
+}
+
+.token.keyword {
+    color: #bda4ff;
+}
+
+.token.keyword.module,
+.token.keyword.control-flow {
+    color: #c586c0;
+}
+
+.token.function,
+.token.function .token.maybe-class-name {
+    color: #8cc8ff;
+}
+
+.token.regex {
+    color: #ce9178;
+}
+
+.token.important {
+    color: #bda4ff;
+}
+
+.token.italic {
+    font-style: italic;
+}
+
+.token.constant {
+    color: #ffffff;
+}
+
+.token.class-name,
+.token.maybe-class-name {
+    color: #3ecf8e;
+}
+
+.token.console {
+    color: #ffffff;
+}
+
+.token.parameter {
+    color: #ffffff;
+}
+
+.token.interpolation {
+    color: #ffffff;
+}
+
+.token.punctuation.interpolation-punctuation {
+    color: #bda4ff;
+}
+
+.token.boolean {
+    color: #bda4ff;
+}
+
+.token.property,
+.token.variable,
+.token.imports .token.maybe-class-name,
+.token.exports .token.maybe-class-name {
+    color: #ffffff;
+}
+
+.token.selector {
+    color: #d7ba7d;
+}
+
+.token.escape {
+    color: #d7ba7d;
+}
+
+.token.tag {
+    color: #bda4ff;
+}
+
+.token.tag .token.punctuation {
+    color: #9a9a9a;
+}
+
+.token.cdata {
+    color: #9a9a9a;
+}
+
+.token.attr-name {
+    color: #ffffff;
+}
+
+.token.attr-value,
+.token.attr-value .token.punctuation {
+    color: #ce9178;
+}
+
+.token.attr-value .token.punctuation.attr-equals {
+    color: #eeeeee;
+}
+
+.token.entity {
+    color: #bda4ff;
+}
+
+.token.namespace {
+    color: #3ecf8e;
+}
+
+pre[class*="language-javascript"],
+code[class*="language-javascript"],
+pre[class*="language-jsx"],
+code[class*="language-jsx"],
+pre[class*="language-typescript"],
+code[class*="language-typescript"],
+pre[class*="language-tsx"],
+code[class*="language-tsx"] {
+    color: #ffffff;
+}
+
+pre[class*="language-css"],
+code[class*="language-css"] {
+    color: #ce9178;
+}
+
+pre[class*="language-html"],
+code[class*="language-html"] {
+    color: #eeeeee;
+}
+
+.language-regex .token.anchor {
+    color: #8cc8ff;
+}
+
+.language-html .token.punctuation {
+    color: #9a9a9a;
+}
+
+pre[class*="language-"] > code[class*="language-"] {
+    position: relative;
+    z-index: 1;
+}

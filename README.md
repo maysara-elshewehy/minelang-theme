@@ -3,7 +3,7 @@
 <br>
 <div align="center">
     <p>
-        <img src="./assets/imgs/minelang-header.png" alt="Mine logo" height="90" />
+        <img src="./assets/imgs/minelang-header.png" alt="Mine logo" height="125" />
     </p>
 </div>
 
