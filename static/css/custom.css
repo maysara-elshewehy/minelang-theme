@@ -407,6 +407,14 @@ p {
     height: auto;
 }
 
+/* With the docs sidebar closed, the logo of the top bar stays where the home page and the blog have it (the sidebar's own logo goes with it).
+   The bar's logo is hidden by default above 1024px because the sidebar carries it. */
+@media (min-width: 1025px) {
+    .page-wrapper:not(.toggled) .page-content .top-header .header-bar .logo-icon {
+        display: block !important;
+    }
+}
+
 .page-wrapper:not(.toggled) .docs-toc {
     display: none !important;
 }
