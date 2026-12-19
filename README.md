@@ -12,7 +12,7 @@
         <b>Mine Programming Language Website Theme.</b>
         <br>
     </p>
-    <a href="https://github.com/minelang/minelang.org"><img src="https://img.shields.io/badge/@-minelang-66dba6"/></a>
+    <a href="https://github.com/minelang"><img src="https://img.shields.io/badge/@-minelang-66dba6"/></a>
     <a href="https://minelang.org"><img src="https://img.shields.io/badge/www-minelang.org-66dba6"/></a>
     <br>
 </div>
