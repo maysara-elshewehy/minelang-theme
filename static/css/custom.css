@@ -120,8 +120,16 @@ table {
 }
 
 .badge.mine-status-badge {
-    background: var(--mine-green-gradient) !important;
+    background: transparent !important;
+    color: var(--mine-green-light) !important;
+    border: 2px solid var(--mine-green);
+    /* uneven radii give the outline a hand-drawn wobble */
+    border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px;
+    transform: rotate(-1.2deg);
+    font-size: 1.15rem !important;
+    padding: .45rem 1.1rem !important;
 }
+.badge.mine-status-badge i { color: var(--mine-green); }
 
 html[data-dark-mode] svg:has(image) {
     filter: invert(0) !important;
@@ -601,11 +609,14 @@ blockquote p:not(:first-of-type) {
     padding-top: 0 !important;
 }
 
-/* Handmade fonts (self-hosted, SIL OFL): Over the Rainbow for headings, Patrick Hand for UI text */
+/* Handmade font (self-hosted, SIL OFL): Patrick Hand for all text, code stays monospace */
 @font-face{font-family:'Over the Rainbow';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/OvertheRainbow.ttf') format('truetype')}
 @font-face{font-family:'Patrick Hand';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/PatrickHand-Regular.ttf') format('truetype')}
-:root{--font-hand:'Over the Rainbow','Patrick Hand',cursive;--font-ui:'Patrick Hand',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
-h1,h2,h3,.hero-title,.page-title{font-family:var(--font-hand);font-weight:400;letter-spacing:.01em}
-h1{font-size:2.6rem}h2{font-size:2.1rem}h3{font-size:1.7rem}
-h4,h5,h6,.sidebar-wrapper a,.sidebar-menu a,.btn,.navbar a,.top-header a{font-family:var(--font-ui);font-weight:400}
-code,pre,kbd,samp{font-family:Consolas,Menlo,Monaco,monospace !important}
+:root{--font-ui:'Patrick Hand',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+body,p,li,td,th,dt,dd,blockquote,label,summary,small,strong,b,em,a,
+h1,h2,h3,h4,h5,h6,.h1,.h2,.h3,.h4,.h5,.h6,
+.lead,.badge,.mine-status-badge,.nav-text-link,.hero-landing p,.card,.card-title,.card-text,.card-body,.btn,.nav-link,.sidebar-wrapper a,.sidebar-menu a,.navbar a,.top-header a,.breadcrumb,.breadcrumb-item{font-family:var(--font-ui) !important}
+h1,h2,h3,h4,h5,h6{font-weight:400;letter-spacing:.01em}
+strong,b{font-weight:400;-webkit-text-stroke:.35px currentColor}
+@media (min-width:1200px){body{font-size:1.12rem}}
+code,pre,kbd,samp,.token{font-family:Consolas,Menlo,Monaco,monospace !important}
