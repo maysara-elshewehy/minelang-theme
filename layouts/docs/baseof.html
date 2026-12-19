@@ -15,7 +15,7 @@
             {{/* The sidebar is open by default only when it has entries: the pages and sections under the current section, as sidebar.html lists them. */}}
             {{ $sidebarItems := 0 }}
             {{ range (where .Site.Sections.ByWeight "Section" "in" .Section) }}{{ $sidebarItems = add $sidebarItems (len (union .Sections .Pages)) }}{{ end }}
-            <div class="page-wrapper{{ if gt $sidebarItems 0 }} toggled{{ end }}">
+            <div class="page-wrapper{{ if gt $sidebarItems 0 }} toggled{{ else }} sidebar-empty{{ end }}">
                 {{- partial (printf "%s/%s" ($.Scratch.Get "pathName") "sidebar.html") . -}}
                     <!-- Start Page Content -->
                     <main class="page-content bg-transparent">

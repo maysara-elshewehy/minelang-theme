@@ -431,6 +431,13 @@ p {
     }
 }
 
+/* A docs page whose sidebar has no entries keeps it closed on every screen: below 1025px the sidebar is open unless the wrapper is `toggled`, so the empty one is pushed out by hand. */
+@media (max-width: 1024px) {
+    .page-wrapper.sidebar-empty .sidebar-wrapper {
+        left: -300px !important;
+    }
+}
+
 .page-wrapper:not(.toggled) .docs-toc {
     display: none !important;
 }
