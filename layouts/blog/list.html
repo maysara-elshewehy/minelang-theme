@@ -4,6 +4,7 @@
     <div class="blog-list mt-4">
         {{ $pages := where .Site.RegularPages "Section" "blog" }}
         {{ $pages = sort $pages "Date" "desc" }}
+        {{ $pages = where $pages "Title" "ne" "" }}
         
         {{ if gt (len $pages) 0 }}
             {{ range $pages }}
@@ -21,7 +22,7 @@
                 <div class="d-flex align-items-center gap-2 small text-muted flex-wrap">
                     {{ if .Params.tags }}
                     <span class="d-flex align-items-center gap-1">
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px;"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                        <svg width="15" height="15" viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="hm-icon" style="vertical-align: -2px;"><path d="M21 13.8L13.6 21.2C12.8 22 11.4 21.8 10.6 21L1.6 12.2 1.9 1.8 12.4 1.6 21.2 10.4C22 11.2 21.8 13 20.9 13.7M7.4 7.2L7.8 7.5"/></svg>
                         {{ range .Params.tags }}
                         <a href="{{ site.BaseURL }}tags/{{ . | urlize }}/" class="badge bg-secondary text-decoration-none blog-tag">{{ . }}</a>
                         {{ end }}
@@ -29,7 +30,7 @@
                     {{ end }}
                     {{ if .Params.author }}
                     <span class="d-flex align-items-center gap-1">
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        <svg width="15" height="15" viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="hm-icon" style="vertical-align: -2px;"><path d="M12 2.4C15 2.2 16.9 4.6 16.6 7.4 16.3 10.2 14.4 11.8 11.8 11.6 9.2 11.4 7.5 9.4 7.8 6.8 8.1 4.2 9.9 2.6 12.4 2.5M3.4 21.4C3.2 18.4 4.8 15.4 8.4 15L15.4 14.8C19 15.2 20.8 17.8 20.6 21.2"/></svg>
                         <a href="{{ site.BaseURL }}authors/{{ .Params.author | urlize }}/" class="text-decoration-none">{{ .Params.author }}</a>
                     </span>
                     {{ end }}

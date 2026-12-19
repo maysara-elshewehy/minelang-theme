@@ -22,7 +22,7 @@
                                 <h1 class="content-title mb-0">Authors</h1>
                                 <div class="main-content mt-4">
                                     {{ range .Pages.ByTitle }}
-                                    {{ $postCount := len (where (where $.Site.RegularPages "Section" "blog") ".Params.author" .Title) }}
+                                    {{ $postCount := len (where (where $.Site.RegularPages "Section" "blog") "Params.author" "in" (slice .Title (lower .Title) (path.Base .RelPermalink))) }}
                                     {{ $githubUrl := "" }}
                                     {{ range .Params.links }}{{ if eq .label "GitHub" }}{{ $githubUrl = .url }}{{ end }}{{ end }}
                                     {{ $avatarUrl := "" }}

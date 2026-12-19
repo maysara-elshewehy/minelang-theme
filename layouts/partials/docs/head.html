@@ -69,6 +69,7 @@
     <link rel="stylesheet" href="{{ $style.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $style.Data.Integrity }}"{{ end -}} crossorigin="anonymous">
     <!-- Custom Global CSS -->
     <link rel="stylesheet" href="{{ "/css/custom.css" | relURL }}">
+    <script src="{{ "/js/mine-motion.js" | relURL }}" defer></script>
     <!-- Katex CSS -->
     {{- if .Params.katex -}}
     {{- $options := dict "enableSourceMap" true }}
