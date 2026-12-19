@@ -415,6 +415,22 @@ p {
     }
 }
 
+/* The separator after the logo, as the home page and the blog have it: shown only where the bar's logo is shown. */
+#top-header .logo-sep {
+    display: none;
+    margin-right: 1.5rem;
+}
+@media (max-width: 1024px) {
+    #top-header .logo-sep {
+        display: block;
+    }
+}
+@media (min-width: 1025px) {
+    .page-wrapper:not(.toggled) #top-header .logo-sep {
+        display: block;
+    }
+}
+
 .page-wrapper:not(.toggled) .docs-toc {
     display: none !important;
 }

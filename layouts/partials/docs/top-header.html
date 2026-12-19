@@ -2,9 +2,10 @@
 <div id="top-header" class="top-header d-print-none">
     <div class="header-bar d-flex justify-content-between">
         <div class="d-flex align-items-center">
-            <a href='{{ with .Site.Params.docs.logoLinkURL }}{{ . }}{{ else }}{{ relLangURL "" }}{{ end }}' class="logo-icon me-3" aria-label="HomePage" alt="HomePage">
+            <a href='{{ with .Site.Params.docs.logoLinkURL }}{{ . }}{{ else }}{{ relLangURL "" }}{{ end }}' class="logo-icon me-4" aria-label="HomePage" alt="HomePage">
                 {{ partial "mine-logo.html" (dict "width" 32 "height" 32) }}
             </a>
+            <div class="logo-sep" style="height: 20px; width: 1px; border-left: 1px solid var(--sidebar-border-color);"></div>
             <button id="close-sidebar" class="btn btn-icon btn-soft">
                 <span class="material-icons size-20 menu-icon align-middle">menu</span>
             </button>
