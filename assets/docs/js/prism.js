@@ -2666,6 +2666,7 @@ Prism.languages.js = Prism.languages.javascript;
 		],
 		"js-extras": "javascript",
 		"json5": "json",
+		"jsonc": "json",
 		"jsonp": "json",
 		"js-templates": "javascript",
 		"kotlin": "clike",

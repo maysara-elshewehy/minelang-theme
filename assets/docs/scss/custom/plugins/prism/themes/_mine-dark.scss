@@ -314,3 +314,225 @@ pre[class*="language-"] > code[class*="language-"] {
     position: relative;
     z-index: 1;
 }
+
+/* ---- Mine Dark: json / jsonc / toml / yaml / bash / powershell / shell-session / ini / diff ---- */
+
+/* data languages: keys green, values like the Mine lexer */
+.language-json .token.property,
+.language-jsonc .token.property,
+.language-json5 .token.property,
+.language-toml .token.property,
+.language-toml .token.class-name,
+.language-ini .token.key,
+.language-ini .token.property,
+.language-yaml .token.key,
+.language-yaml .token.atrule {
+    color: #3ecf8e;
+}
+
+.language-ini .token.section,
+.language-ini .token.selector {
+    color: #3ecf8e;
+}
+
+.language-json .token.punctuation,
+.language-jsonc .token.punctuation,
+.language-toml .token.punctuation,
+.language-yaml .token.punctuation,
+.language-ini .token.punctuation {
+    color: #9a9a9a;
+}
+
+.language-json .token.operator,
+.language-jsonc .token.operator,
+.language-toml .token.operator,
+.language-yaml .token.operator,
+.language-ini .token.operator {
+    color: #bda4ff;
+}
+
+.language-json .token.string,
+.language-jsonc .token.string,
+.language-toml .token.string,
+.language-yaml .token.string,
+.language-ini .token.value,
+.language-ini .token.string {
+    color: #ce9178;
+}
+
+.language-json .token.number,
+.language-jsonc .token.number,
+.language-toml .token.number,
+.language-toml .token.date,
+.language-yaml .token.number,
+.language-yaml .token.datetime,
+.language-ini .token.number {
+    color: #ffcda1;
+}
+
+.language-json .token.boolean,
+.language-json .token.null,
+.language-json .token.keyword,
+.language-jsonc .token.boolean,
+.language-jsonc .token.null,
+.language-jsonc .token.keyword,
+.language-toml .token.boolean,
+.language-yaml .token.boolean,
+.language-yaml .token.null,
+.language-yaml .token.important,
+.language-ini .token.boolean {
+    color: #bda4ff;
+}
+
+.language-yaml .token.directive,
+.language-yaml .token.tag,
+.language-yaml .token.anchor,
+.language-yaml .token.alias {
+    color: #8cc8ff;
+}
+
+.token.string .token.escape,
+.token.string .token.entity {
+    color: #d7ba7d;
+}
+
+/* shell: bash / sh / shell-session / powershell */
+.language-bash .token.function,
+.language-sh .token.function,
+.language-shell .token.function,
+.language-shell-session .token.function,
+.language-powershell .token.function,
+.language-bash .token.builtin,
+.language-sh .token.builtin,
+.language-shell .token.builtin,
+.language-shell-session .token.builtin,
+.language-shell-session .token.command,
+.language-powershell .token.builtin {
+    color: #8cc8ff;
+}
+
+.language-bash .token.keyword,
+.language-sh .token.keyword,
+.language-shell .token.keyword,
+.language-shell-session .token.keyword,
+.language-powershell .token.keyword {
+    color: #c586c0;
+}
+
+/* declaration-like keywords stay violet */
+.language-bash .token.keyword.declaration,
+.language-sh .token.keyword.declaration,
+.language-shell .token.keyword.declaration,
+.language-shell-session .token.keyword.declaration {
+    color: #bda4ff;
+}
+
+.language-bash .token.variable,
+.language-sh .token.variable,
+.language-shell .token.variable,
+.language-shell-session .token.variable,
+.language-powershell .token.variable,
+.token.environment,
+.language-bash .token.constant {
+    color: #ffffff;
+}
+
+/* flags (-x, --long): gold, distinct from strings and numbers */
+.language-bash .token.parameter,
+.language-sh .token.parameter,
+.language-shell .token.parameter,
+.language-shell-session .token.parameter,
+.language-powershell .token.parameter {
+    color: #d7ba7d;
+}
+
+.language-bash .token.function-name,
+.language-sh .token.function-name {
+    color: #8cc8ff;
+}
+
+.language-bash .token.shebang,
+.language-bash .token.important,
+.language-sh .token.important,
+.language-bash .token.file-descriptor {
+    color: #747474;
+}
+
+.language-bash .token.operator,
+.language-sh .token.operator,
+.language-shell .token.operator,
+.language-shell-session .token.operator,
+.language-powershell .token.operator {
+    color: #bda4ff;
+}
+
+.language-bash .token.punctuation,
+.language-sh .token.punctuation,
+.language-shell .token.punctuation,
+.language-shell-session .token.punctuation,
+.language-powershell .token.punctuation {
+    color: #9a9a9a;
+}
+
+.language-bash .token.number,
+.language-sh .token.number,
+.language-shell-session .token.number,
+.language-powershell .token.number {
+    color: #ffcda1;
+}
+
+.language-bash .token.boolean,
+.language-powershell .token.boolean {
+    color: #bda4ff;
+}
+
+.language-bash .token.string .token.variable,
+.language-bash .token.string .token.environment {
+    color: #ffffff;
+}
+
+.language-shell-session .token.prompt,
+.language-shell-session .token.command .token.prompt {
+    color: #747474;
+    user-select: none;
+}
+
+.language-shell-session .token.output {
+    color: #eeeeee;
+}
+
+/* diff */
+.token.diff.inserted,
+.token.inserted-sign,
+.token.inserted {
+    color: #3ecf8e;
+}
+
+.token.diff.deleted,
+.token.deleted-sign,
+.token.deleted {
+    color: #ff6b6b;
+}
+
+.token.coord {
+    color: #8cc8ff;
+}
+
+/* errors */
+.token.error,
+.token.invalid {
+    color: #ff6b6b;
+}
+
+/* line numbers */
+.line-numbers .line-numbers-rows {
+    border-right-color: #2a2a2a;
+}
+
+.line-numbers-rows > span:before {
+    color: #747474;
+}
+
+:not(pre) > code[class*="language-"] {
+    background: #171717;
+}
